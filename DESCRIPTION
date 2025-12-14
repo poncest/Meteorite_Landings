@@ -1,0 +1,17 @@
+Package: MeteoriteExplorer
+Title: NASA Meteorite Explorer
+Version: 1.0.0
+Imports:
+    shiny,
+    shinydashboard,
+    shinyWidgets,
+    shinyjs,
+    ggiraph,
+    ggdist,
+    leaflet,
+    DT,
+    dplyr,
+    ggplot2,
+    scales,
+    forcats,
+    janitor
