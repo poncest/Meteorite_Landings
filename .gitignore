@@ -3,5 +3,3 @@
 .RData
 .Ruserdata
 rsconnect/
-*.csv
-*.rds
